@@ -1,0 +1,12 @@
+h1 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-top: 4rem;
+  color: purple;
+}
+
+h2 {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: rgb(243, 66, 96);
+  letter-spacing: 1px;
+  font-style: italic;
+}
